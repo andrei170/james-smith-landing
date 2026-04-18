@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>James Smith - Business Mentorship 2.0</title>
+<meta name="description" content="From PT to 8 figures. 12,000+ coaches trained. Business Mentorship 2.0: the exact systems behind 4 seven-figure businesses.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#080810;--bg-2:#0e0e1c;--surface:#16162a;--line:rgba(99,102,241,.18);
+--text:#eef0ff;--muted:#8b8fa8;--accent:#6366f1;--accent-2:#818cf8;--glow:#a5b4fc;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(circle,rgba(99,102,241,.02) 1px,transparent 1px);background-size:28px 28px;pointer-events:none;z-index:0}
+body::after{content:'';position:fixed;top:-30%;left:50%;transform:translateX(-50%);width:80%;height:70%;background:radial-gradient(circle,rgba(99,102,241,.08) 0%,transparent 60%);pointer-events:none;z-index:0}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+nav{padding:28px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(8,8,16,.92);backdrop-filter:blur(14px);z-index:100}
+.nav-inner{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.02em}.logo span{color:var(--accent-2)}
+.nav-cta{padding:10px 22px;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:#fff;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;transition:.2s}.nav-cta:hover{opacity:.9}
+section{padding:100px 0;position:relative}
+.eyebrow{display:inline-block;padding:6px 14px;background:rgba(99,102,241,.08);border:1px solid rgba(99,102,241,.3);border-radius:20px;font-size:12px;font-weight:600;color:var(--accent-2);letter-spacing:.15em;text-transform:uppercase;margin-bottom:24px}
+h1{font-size:clamp(42px,6vw,74px);font-weight:800;line-height:1.03;letter-spacing:-.03em;margin-bottom:24px}
+h1 em{font-style:normal;background:linear-gradient(135deg,var(--accent) 0%,var(--glow) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-size:clamp(32px,4vw,48px);font-weight:700;line-height:1.15;letter-spacing:-.02em;margin-bottom:20px}
+h3{font-size:22px;font-weight:600;margin-bottom:14px}
+p{color:var(--muted);font-size:17px;max-width:680px}
+.hero{padding-top:80px;text-align:center}
+.hero p{font-size:20px;margin:0 auto 40px;max-width:720px}
+.cred-banner{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;padding:12px 24px;background:rgba(99,102,241,.08);border:1px solid rgba(99,102,241,.3);border-radius:999px;font-size:13px;color:var(--accent-2);font-weight:600;margin-bottom:24px}
+.cred-banner span{opacity:.4}
+.cta-primary{display:inline-block;padding:18px 38px;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:#fff;text-decoration:none;border-radius:12px;font-weight:700;font-size:16px;box-shadow:0 10px 40px rgba(99,102,241,.3);transition:.2s}
+.cta-primary:hover{transform:translateY(-2px)}
+.vsl-box{max-width:900px;margin:60px auto;aspect-ratio:16/9;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.vsl-box::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,rgba(99,102,241,.1) 0%,transparent 60%)}
+.play-btn{width:88px;height:88px;border-radius:50%;background:rgba(99,102,241,.15);border:2px solid var(--accent);display:flex;align-items:center;justify-content:center;z-index:1;cursor:pointer;transition:.3s}
+.play-btn:hover{background:rgba(99,102,241,.25);transform:scale(1.05)}
+.play-btn svg{width:32px;height:32px;fill:var(--accent-2);margin-left:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin:80px 0 0;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-num{font-size:40px;font-weight:800;background:linear-gradient(135deg,var(--accent) 0%,var(--glow) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.03em}
+.stat-label{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-top:6px}
+.problem-grid,.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px}
+.card{padding:36px;background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;transition:.3s}
+.card:hover{border-color:rgba(99,102,241,.4);transform:translateY(-4px)}
+.card-num{font-size:14px;color:var(--accent-2);font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px}
+.card h3{color:var(--text)}.card p{font-size:15px}
+.divider{height:1px;background:linear-gradient(90deg,transparent 0%,var(--line) 50%,transparent 100%)}
+.lead-capture{background:linear-gradient(135deg,rgba(99,102,241,.08) 0%,rgba(129,140,248,.03) 100%);border:1px solid rgba(99,102,241,.2);border-radius:24px;padding:70px 60px;text-align:center;margin:80px 0}
+.lead-capture h2{max-width:640px;margin:0 auto 20px}
+.form-row{display:flex;gap:12px;max-width:520px;margin:36px auto 0}
+.form-row input{flex:1;padding:18px 22px;background:var(--bg);border:1px solid var(--line);border-radius:12px;color:var(--text);font-size:15px;font-family:inherit}
+.form-row input:focus{outline:none;border-color:var(--accent)}
+.form-row button{padding:18px 32px;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:#fff;border:none;border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;font-family:inherit;transition:.2s}
+.form-row button:hover{opacity:.9}
+.offer-box{background:linear-gradient(135deg,#0e0e1c 0%,#1a1a32 100%);border:1px solid rgba(99,102,241,.25);border-radius:24px;padding:60px;margin-top:40px}
+.offer-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.offer-price{font-size:46px;font-weight:800;background:linear-gradient(135deg,var(--accent) 0%,var(--glow) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.03em;line-height:1.1}
+.offer-price small{font-size:16px;color:var(--muted);font-weight:500;-webkit-text-fill-color:var(--muted);display:block;margin-top:8px}
+.feature-list{list-style:none;margin-top:24px}
+.feature-list li{padding:12px 0;color:var(--text);display:flex;align-items:flex-start;gap:12px;font-size:15px}
+.feature-list li::before{content:'\2713';color:var(--accent-2);font-weight:700;flex-shrink:0}
+.bio{display:grid;grid-template-columns:1fr 1.5fr;gap:60px;align-items:center}
+.bio-img{aspect-ratio:4/5;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:20px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+.faq-item{border-bottom:1px solid var(--line);padding:24px 0;cursor:pointer}
+.faq-q{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:18px;color:var(--text)}
+.faq-plus{width:24px;height:24px;position:relative;flex-shrink:0}
+.faq-plus::before,.faq-plus::after{content:'';position:absolute;background:var(--accent-2);top:50%;left:50%;transition:.3s}
+.faq-plus::before{width:14px;height:2px;transform:translate(-50%,-50%)}
+.faq-plus::after{width:2px;height:14px;transform:translate(-50%,-50%)}
+.faq-item.open .faq-plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq-a{max-height:0;overflow:hidden;transition:.3s}
+.faq-item.open .faq-a{max-height:300px;padding-top:14px}
+.footer{padding:60px 0;border-top:1px solid var(--line);text-align:center}
+.footer p{margin:0 auto;font-size:14px}
+@media(max-width:768px){
+.problem-grid,.pillar-grid,.stats{grid-template-columns:1fr}
+.offer-grid,.bio{grid-template-columns:1fr}
+.lead-capture,.offer-box{padding:40px 24px}
+.form-row{flex-direction:column}
+section{padding:70px 0}
+.stats{gap:20px}
+.cred-banner{font-size:11px;gap:8px;padding:10px 16px}
+}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="container nav-inner">
+<div class="logo">JAMES<span>SMITH</span></div>
+<a href="#apply" class="nav-cta">Apply Now</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="cred-banner reveal">5M+ FOLLOWERS<span>|</span>8 FIGURES SINCE 2016<span>|</span>12,000+ COACHES TRAINED<span>|</span>3X BESTSELLING AUTHOR</div>
+<h1 class="reveal">From The Gym Floor<br>To <em>8 Figures.</em> Here's How.</h1>
+<p class="reveal">I charged 30 quid an hour as a PT. Today I run four businesses, have trained 12,000+ coaches through Business Mentorship, and co-founded a brand valued at $20M. This is the exact system I used. Not theory. Lived experience.</p>
+<div class="vsl-box reveal">
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<a href="#apply" class="cta-primary reveal">Apply For Business Mentorship</a>
+<div class="stats reveal">
+<div><div class="stat-num">5M+</div><div class="stat-label">Followers</div></div>
+<div><div class="stat-num">12K+</div><div class="stat-label">Coaches Trained</div></div>
+<div><div class="stat-num">100K+</div><div class="stat-label">Academy Members</div></div>
+<div><div class="stat-num">$20M</div><div class="stat-label">Neutonic Valuation</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE PROBLEM</div>
+<h2 class="reveal">Why 95% Of Online Coaches<br>Plateau Under $10K/Month</h2>
+<p class="reveal" style="font-size:18px">It is almost never because they are bad at coaching. It is because they have no business infrastructure.</p>
+<div class="problem-grid">
+<div class="card reveal">
+<div class="card-num">REASON 01</div>
+<h3>Selling Your Time</h3>
+<p>1-on-1 sessions, hourly rates, manual bookings. Your income caps at however many hours you can physically work. That is not a business. That is a job where you are your own boss.</p>
+</div>
+<div class="card reveal">
+<div class="card-num">REASON 02</div>
+<h3>No Conversion System</h3>
+<p>You post content, get likes, wait for DMs, and manually close in conversations. That works until you hit 20-30 clients. Then your inbox is chaos and your income caps at your bandwidth.</p>
+</div>
+<div class="card reveal">
+<div class="card-num">REASON 03</div>
+<h3>Platform Dependency</h3>
+<p>Your entire business lives on Instagram. One algorithm change, one shadow ban, one platform shift and your income disappears. You own nothing.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE SYSTEM</div>
+<h2 class="reveal">Business Mentorship 2.0:<br>Built From 10 Years Of Doing This</h2>
+<div class="pillar-grid">
+<div class="card reveal">
+<div class="card-num">PILLAR 1</div>
+<h3>Content That Converts</h3>
+<p>Not just likes and followers. Content strategy designed to move people from "good post" to "here are my card details." Brand positioning, video editing, storytelling frameworks that sell.</p>
+</div>
+<div class="card reveal">
+<div class="card-num">PILLAR 2</div>
+<h3>Sales Automation</h3>
+<p>Email marketing. ManyChat. Lead magnets. Nurture sequences. Application funnels. By the time someone books a call with you, they have already self-qualified. You stop chasing. Clients come to you.</p>
+</div>
+<div class="card reveal">
+<div class="card-num">PILLAR 3</div>
+<h3>Scale Beyond Hours</h3>
+<p>Pricing, packaging, group offers, digital products. Decouple your income from your calendar. Go from selling 1-on-1 sessions to running a business that generates revenue whether you are working or not.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="lead-capture reveal">
+<div class="eyebrow">FREE RESOURCE</div>
+<h2>The Business Automation Blueprint</h2>
+<p style="margin:0 auto">The system I use to convert 5M+ followers into revenue without manually replying to every DM. How to set up your first lead magnet, email capture, and nurture sequence this week.</p>
+<form class="form-row" onsubmit="event.preventDefault();alert('Check your inbox.')">
+<input type="email" placeholder="Enter your email" required>
+<button type="submit">Get The Blueprint</button>
+</form>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="apply">
+<div class="container">
+<div class="eyebrow reveal">THE PROGRAMME</div>
+<h2 class="reveal">Business Mentorship 2.0</h2>
+<div class="offer-box reveal">
+<div class="offer-grid">
+<div>
+<div class="offer-price">Application Based<small>Payment plans available. Lifetime access. New modules every month.</small></div>
+<p style="margin-top:16px">Everything I have learned building four 7-figure businesses, compressed into one programme. 7 modules, 60+ lessons, updated monthly with what is working right now. Not what worked two years ago.</p>
+<ul class="feature-list">
+<li>7 modules: positioning, content, email, sales, pricing, operations, YouTube</li>
+<li>60+ video lessons with implementation tasks</li>
+<li>New modules recorded every month (lifetime updates)</li>
+<li>Private community with direct access to James</li>
+<li>Bonus: Content Mastery, Email Marketing, ManyChat Automation, YouTube Growth</li>
+<li>Lifetime access. Buy once. Every future update is yours.</li>
+</ul>
+</div>
+<div>
+<div style="background:rgba(99,102,241,.08);border:1px solid rgba(99,102,241,.2);border-radius:16px;padding:32px;text-align:center">
+<div class="eyebrow">RESULTS</div>
+<h3 style="margin-bottom:12px">Sam. $61K In A Single Month.</h3>
+<p style="margin:0 auto 16px">Joined as a PT doing okay. Rebuilt his offer, set up email, followed the content strategy for 90 days. Hit $61K in month 12.</p>
+<div style="border-top:1px solid var(--line);padding-top:16px;margin-top:16px">
+<p style="font-size:14px;margin:0 auto">600+ coaches with documented results. PTs going from 5 to 40 clients. Follower growth from 3K to 20K+ in 5 months.</p>
+</div>
+<a href="#apply" class="cta-primary" style="width:100%;margin-top:24px">Apply Now</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="bio">
+<div class="bio-img reveal">[James's photo]</div>
+<div class="reveal">
+<div class="eyebrow">ABOUT JAMES</div>
+<h2>From 30 Quid An Hour To 8 Figures</h2>
+<p style="font-size:17px;margin-top:20px">At 24, I became a personal trainer. Charged 30 pounds an hour on the gym floor in London. Built the James Smith Academy to 100,000+ members. Wrote three Sunday Times bestsellers. Co-founded Neutonic, now valued at $20M.</p>
+<p style="margin-top:16px">Today I run four businesses, have 5M+ followers across platforms, and mentor 12,000+ coaches through Business Mentorship. My only focus is making sure the coaches who follow me actually build something that lasts.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container" style="max-width:820px">
+<div class="eyebrow reveal">FAQ</div>
+<h2 class="reveal">Common Questions</h2>
+<div style="margin-top:40px">
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Is this only for personal trainers?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>No. Most students come from fitness because that is my background, but the business principles apply to any personal brand, coach, or service provider. The systems are the same regardless of your niche.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>How much does it cost?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Application-based. Investment is discussed during the application process. Payment plans are available for accepted applicants.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Do I get direct access to James?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Yes. I check the private community daily and respond to questions personally. Not a team member. Not a VA. Me.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>What if I am just starting out?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>The mentorship is structured progressively. Whether you are pre-revenue or at $20K/month looking to break through, the modules cover zero to scale.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>What makes this different from other business coaching?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>I have actually built the businesses. Four of them. Plus a supplement brand valued at $20M. Most business coaches sell coaching. That is their only business. I teach from 10 years of building, not from a playbook I bought from someone else.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="text-align:center">
+<div class="container">
+<h2 class="reveal">Ready To Build A Real Business?</h2>
+<p class="reveal" style="margin:20px auto 40px">Application takes 2 minutes. If you are accepted, we will schedule a call to discuss the programme and whether it is right for where you are now.</p>
+<a href="#apply" class="cta-primary reveal">Apply Now</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<p>&copy; 2026 James Smith Business Mentorship. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script>
+</body>
+</html>
